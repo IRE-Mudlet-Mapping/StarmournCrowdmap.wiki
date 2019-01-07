@@ -31,4 +31,4 @@ The current individuals overseeing these rules and who are open for complaints.
 
 |In-game name | GitHub alias |
 |-------------|--------------|
-|?    |[Hevlikn](https://github.com/Hevlikn)|
+|Casimar    |[Hevlikn](https://github.com/Hevlikn)|
