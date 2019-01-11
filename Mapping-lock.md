@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area|
 |-------------|--------------|-----|
-
+|Dracunos|[Zombilicious](https://github.com/zombilicious)|Haven|
 
 Queue
 -----
