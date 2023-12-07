@@ -36,7 +36,7 @@ A change in the context of the crowdmap contains of 3 parts:
 
 This is probably the most important step as it uploads the changed map data to github. For this, first export your map from mudlet with the command `map save custom` and rename that file to `map`. If you are on windows and get a warning about file endings, you can safely ignore it.
 
-Then log into your github account (if you haven't done so already) and go to `https://github.com/<username>/StarmournCrowdmap/tree/gh-pages/Map` (`<username>` replaced by your github user name), which is a folder in your copy of the crowdmap repository.
+Then log into your github account (if you haven't done so already) and go to `https://github.com/<username>/StarmournCrowdmap/tree/development/Map` (`<username>` replaced by your github user name), which is a folder in your copy of the crowdmap repository.
 
 Press the `Upload files` button right above the file listing:
 
